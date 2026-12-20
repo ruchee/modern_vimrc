@@ -1,6 +1,6 @@
 " -----------------  Author: Ruchee
 " -----------------   Email: my@ruchee.com
-" -----------------    Date: 2024-05-10 10:55:24
+" -----------------    Date: 2026-12-20 22:18:00
 " -----------------   https://github.com/ruchee/modern_vimrc
 
 
@@ -773,6 +773,7 @@ let g:ale_fixers = {
             \ 'cpp': ['clang-format'],
             \ 'rust': ['rustfmt'],
             \ 'php': ['php_cs_fixer'],
+            \ 'ruby': ['rubocop'],
             \ 'javascript': ['prettier'],
             \ 'typescript': ['prettier'],
             \ }
